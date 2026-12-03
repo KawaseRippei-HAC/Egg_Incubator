@@ -28,7 +28,7 @@
 | **自身の役割** | PG（タマゴの挙動・ジャイロ操作・難易度調整・ver管理）|
 
 ## 📷プレイ画面
-**動画リンク:** [プレイ動画(Google Drive)](https://x.gd/BWg2x)
+**動画リンク:** [プレイ動画(Google Drive)](https://x.gd/BWg2x](https://drive.google.com/drive/u/3/folders/1MKWpVGpQweh_Px0P_m4JbOMFN4gU74n_)
 
 - プレイ画面の上のゲージを満たすと孵化(クリア)
 - スイートスポットに乗っていると孵化ゲージが進む
